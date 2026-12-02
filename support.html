@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Reconcile</title>
+<style>
+  :root { --ink:#1a1a1a; --muted:#6b6b6b; --line:#e5e5e5; --bg:#faf9f7; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+         -webkit-font-smoothing:antialiased; }
+  main { max-width:680px; margin:0 auto; padding:56px 24px 96px; }
+  h1 { font-size:28px; line-height:1.25; margin:0 0 8px; letter-spacing:-0.02em; }
+  .updated { color:var(--muted); font-size:14px; margin:0 0 32px; }
+  h2 { font-size:18px; margin:40px 0 12px; letter-spacing:-0.01em; }
+  p, li { color:#2b2b2b; }
+  ul { padding-left:20px; }
+  li { margin:6px 0; }
+  details { border-bottom:1px solid var(--line); padding:16px 0; }
+  summary { cursor:pointer; font-weight:600; list-style:none; }
+  summary::-webkit-details-marker { display:none; }
+  summary::before { content:"+ "; color:var(--muted); }
+  details[open] summary::before { content:"− "; }
+  details p, details ul { margin:12px 0 0; }
+  .contact { border:1px solid var(--line); border-radius:8px; padding:20px; margin:24px 0; background:#fff; }
+  .contact a { font-weight:600; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:14px;
+         background:#f0eeea; padding:1px 5px; border-radius:3px; }
+  a { color:var(--ink); }
+  footer { margin-top:56px; padding-top:24px; border-top:1px solid var(--line);
+           color:var(--muted); font-size:14px; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Support</h1>
+<p class="updated">Reconcile · record keeping for supplements and medications</p>
+
+<div class="contact">
+  <p><strong>Need help?</strong> Email <a href="mailto:haudyjiang@gmail.com">haudyjiang@gmail.com</a></p>
+  <p style="margin-bottom:0;color:var(--muted)">We usually reply within 2 business days. Please include your iOS version and app version.</p>
+</div>
+
+<h2>Frequently asked</h2>
+
+<details open>
+  <summary>Where is my data stored?</summary>
+  <p>On your device. There is no account and no sign-up. Two optional features can move data off the device — iCloud Sync and the API Relay — and both are off by default. See the <a href="./privacy.html">Privacy Policy</a> for exactly what each one does.</p>
+</details>
+
+<details>
+  <summary>How do I connect my own AI assistant?</summary>
+  <p>Open Settings → Open API. Generate a key, then copy the Skill text or download the <code>.md</code> file and give it to your assistant. The Skill file contains the key and the instructions the assistant needs.</p>
+  <p>You can revoke the key at any time from the same screen. Revoked keys stop working immediately.</p>
+</details>
+
+<details>
+  <summary>What exactly gets uploaded if I turn on the API Relay?</summary>
+  <p>Ingredient identifiers, amounts, units, dosage form, dates and times, and intake status. That is all.</p>
+  <p>Product brand names, product names, prices, purchase channels, your notes, symptom entries, and lab values are never uploaded. Nothing uploaded is linked to your identity.</p>
+</details>
+
+<details>
+  <summary>Does the app provide AI recommendations?</summary>
+  <p>No. The app does not operate an AI model and does not hold credentials for any model provider. If you want to use an AI assistant, you connect your own provider with your own API key — the request goes from your device straight to that provider, and we never see it.</p>
+  <p>All comparisons inside the app are produced by a deterministic rule engine with every value traced to a cited source, not generated text.</p>
+</details>
+
+<details>
+  <summary>Which reference values does the app use?</summary>
+  <p>The reference standard is switchable. The app ships with US NIH / ODS values, China DRIs 2023, and EU reference values. Each figure carries its source, URL, and version date, and the app always tells you which standard it is comparing against.</p>
+</details>
+
+<details>
+  <summary>Does the app make medical claims?</summary>
+  <p>No. It records what you take and compares your intake against published reference values. It does not diagnose, treat, cure, or prevent any condition, and it does not tell you what to take. Talk to a qualified healthcare professional before changing your regimen.</p>
+</details>
+
+<details>
+  <summary>How do I delete my data?</summary>
+  <p><strong>On the device:</strong> Settings → Delete All Data.</p>
+  <p><strong>On the server:</strong> Settings → API Relay → Delete Server Data. This permanently deletes all relay records and issued keys. Deletion is immediate and we keep no backup.</p>
+</details>
+
+<details>
+  <summary>Does the app work offline?</summary>
+  <p>Yes, fully. Everything except the optional API Relay works with no network connection at all.</p>
+</details>
+
+<details>
+  <summary>How do refunds work?</summary>
+  <p>Purchases are handled by Apple. Request a refund at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. We cannot issue refunds directly.</p>
+</details>
+
+<details>
+  <summary>I have a feature request or found a bug.</summary>
+  <p>Email <a href="mailto:haudyjiang@gmail.com">haudyjiang@gmail.com</a> with a short description and, if possible, the steps to reproduce it. Feature requests are read even when they are not answered quickly.</p>
+</details>
+
+<footer>
+  <p><a href="./index.html">Reconcile</a> · <a href="./privacy.html">Privacy Policy</a></p>
+</footer>
+
+</main>
+</body>
+</html>

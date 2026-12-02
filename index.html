@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reconcile — an intake ledger your AI can read</title>
+<meta name="description" content="Supplements, water, caffeine, alcohol, meals. Your AI records what went in. Reconcile totals every nutrient across every source and compares it to a cited limit.">
+<style>
+  :root { --ink:#1a1a1a; --muted:#6b6b6b; --line:#e5e5e5; --bg:#faf9f7; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+         -webkit-font-smoothing:antialiased; }
+  main { max-width:680px; margin:0 auto; padding:96px 24px 96px; }
+  .eyebrow { color:var(--muted); font-size:13px; letter-spacing:0.08em;
+             text-transform:uppercase; margin:0 0 20px; }
+  h1 { font-size:40px; line-height:1.15; margin:0 0 20px; letter-spacing:-0.03em; font-weight:600; }
+  .lede { font-size:20px; line-height:1.5; color:#3a3a3a; margin:0 0 20px; }
+  .cta { display:inline-block; background:var(--ink); color:#fff; text-decoration:none;
+         padding:14px 26px; border-radius:8px; font-weight:600; font-size:16px; margin-top:20px; }
+  .cta:hover { opacity:.88; }
+  .note { color:var(--muted); font-size:14px; margin:14px 0 0; }
+  hr { border:0; border-top:1px solid var(--line); margin:64px 0; }
+  h2 { font-size:15px; letter-spacing:0.06em; text-transform:uppercase;
+       color:var(--muted); margin:0 0 24px; font-weight:600; }
+  .row { display:flex; gap:20px; padding:20px 0; border-bottom:1px solid var(--line); }
+  .row:last-child { border-bottom:0; }
+  .row dt { flex:0 0 170px; font-weight:600; font-size:15px; }
+  .row dd { margin:0; color:#3a3a3a; font-size:15px; }
+  .mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:14px;
+          background:#f0ece6; padding:16px; border-radius:8px; overflow-x:auto;
+          white-space:pre; line-height:1.75; color:#2b2b2b; }
+  .claim { font-size:22px; line-height:1.45; letter-spacing:-0.01em; margin:0; color:var(--ink); }
+  a { color:var(--ink); }
+  footer { margin-top:72px; padding-top:24px; border-top:1px solid var(--line);
+           color:var(--muted); font-size:14px; }
+  footer a { color:var(--muted); }
+  @media (max-width:520px) {
+    main { padding:56px 20px 64px; }
+    h1 { font-size:30px; }
+    .lede { font-size:18px; }
+    .claim { font-size:19px; }
+    .row { flex-direction:column; gap:6px; }
+    .row dt { flex:none; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<p class="eyebrow">iPhone · Local-first · Open API</p>
+
+<h1>An intake ledger your AI can read.</h1>
+
+<p class="lede">Supplements, water, caffeine, alcohol, meals. Your AI records what went in. Reconcile keeps the math straight — every nutrient totalled across every source, against a limit with a citation.</p>
+
+<p class="lede">No food database. No image recognition. <strong>The app does not guess. It counts.</strong></p>
+
+<a class="cta" href="#">Download on the App Store</a>
+<p class="note">Free to use. No account, no ads, no tracking.</p>
+
+<hr>
+
+<h2>What it does</h2>
+
+<dl>
+  <div class="row">
+    <dt>Ingredient totals</dt>
+    <dd>Three different bottles can all contain vitamin B6. Add them up, see the real number, compare it to the upper limit.</dd>
+  </div>
+  <div class="row">
+    <dt>Duplicate detection</dt>
+    <dd>Finds nutrients you are buying twice, so you can drop a product instead of stacking it.</dd>
+  </div>
+  <div class="row">
+    <dt>Cited references</dt>
+    <dd>US NIH / ODS, China DRIs 2023, and EU values. Every figure carries its source, URL, and version date, and the app always tells you which standard it used.</dd>
+  </div>
+  <div class="row">
+    <dt>Provenance on every entry</dt>
+    <dd>A nutrition label, you, or your AI's estimate — each entry is marked with where the number came from, and estimates look different from label data.</dd>
+  </div>
+  <div class="row">
+    <dt>Interaction checks</dt>
+    <dd>Spacing and timing rules with a severity level and a source for each one. Information, not advice.</dd>
+  </div>
+  <div class="row">
+    <dt>Open API + Skill</dt>
+    <dd>Generate a key, paste the Skill file into your assistant. It can read your ledger, add entries, and pull the reconciliation results.</dd>
+  </div>
+  <div class="row">
+    <dt>Local-first</dt>
+    <dd>Your records stay on your device. The API relay is off by default and uploads only a restricted subset — never brands, prices, or notes.</dd>
+  </div>
+</dl>
+
+<hr>
+
+<h2>What your assistant can do with it</h2>
+
+<div class="mono">> What did I take today, and am I over anything?
+
+  Vitamin D    2,000 IU   100% of the US UL    label
+  Vitamin B6   8.2 mg       8% of the US UL    label
+               (two bottles overlap)
+  Caffeine     150 mg            —            your AI, est.
+  Water        1.8 L             —            you
+
+  Iron + calcium taken together 12 times
+  — spacing recommended, source attached</div>
+
+<p class="note">Every response carries the reference standard and a "not medical advice" note, so the answer your assistant writes keeps its limits. Only label data can raise a limit warning — an AI estimate is recorded, never treated as fact.</p>
+
+<hr>
+
+<h2>What it is not</h2>
+
+<p>Reconcile does not run an AI model, does not ship a food database, does not recognise photos, and does not recommend what to take. It records, it totals, and it compares against published values. Your AI provider is yours to choose and yours to configure.</p>
+
+<hr>
+
+<h2>Why not just a text file?</h2>
+
+<p class="claim">Recording is easy. Getting the arithmetic right is not.</p>
+
+<p>An assistant can write your intake into a markdown file. What it cannot reliably do is add forty nutrients across nine products, hold the reference table with its version and source, and answer "how much vitamin D did I average last quarter" without drifting.</p>
+
+<p>Reconcile does the part that has to be exact. Your AI does the part that needs judgement.</p>
+
+<footer>
+  <p><a href="./privacy.html">Privacy Policy</a> · <a href="./support.html">Support</a> · <a href="mailto:haudyjiang@gmail.com">haudyjiang@gmail.com</a></p>
+</footer>
+
+</main>
+</body>
+</html>
